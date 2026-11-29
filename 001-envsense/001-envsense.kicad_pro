@@ -469,7 +469,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -514,7 +514,43 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
+        "wire_width": 8
+      },
+      {
+        "bus_width": 16,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "bus_width": 16,
+        "name": "RTN",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(72, 72, 72)",
+        "tuning_profile": "",
+        "wire_width": 12
+      },
+      {
+        "bus_width": 12,
+        "name": "Sig",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 132, 132)",
+        "tuning_profile": "",
         "wire_width": 6
+      },
+      {
+        "bus_width": 14,
+        "name": "USB_Diff",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(204, 102, 0)",
+        "tuning_profile": "",
+        "wire_width": 8
       }
     ],
     "meta": {
@@ -522,7 +558,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "RTN",
+        "pattern": "*RTN*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -673,7 +714,7 @@
         "uuid": "0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
       }
     ],
-    "used_designators": "#PWR1-16,BT1,C1-16,D1-2,J1-3,L1,Q1,R1-11,U1-11",
+    "used_designators": "#FLG1-5,#PWR1-20,BT1,C1-16,D1-2,J1-3,L1,Q1,R1-13,SW1-2,U1-11",
     "variants": []
   },
   "sheets": [
