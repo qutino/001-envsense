@@ -5444,12 +5444,6 @@
 		(uuid "dc1f2a88-7424-4b8d-ac53-93d518773bbc")
 	)
 	(junction
-		(at 39.37 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de118a84-f0d2-47c8-b30f-e2951fdebc3b")
-	)
-	(junction
 		(at 68.58 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5530,6 +5524,10 @@
 		(uuid "6295f1ff-3b56-49ff-9cd7-e7482a639fc8")
 	)
 	(no_connect
+		(at 267.97 205.74)
+		(uuid "7a5b729d-e05f-417b-bcb5-d7f58e4a47ad")
+	)
+	(no_connect
 		(at 237.49 223.52)
 		(uuid "8148cdf0-e59b-4dba-9932-894b20b3ce5c")
 	)
@@ -5552,6 +5550,10 @@
 	(no_connect
 		(at 185.42 260.35)
 		(uuid "d8372533-3642-4ed0-974d-a765a602ac83")
+	)
+	(no_connect
+		(at 267.97 203.2)
+		(uuid "d99edf79-00e9-4114-ae90-b58e7bf50789")
 	)
 	(no_connect
 		(at 237.49 228.6)
@@ -5660,16 +5662,6 @@
 			(type default)
 		)
 		(uuid "114f8ed1-2a66-4a35-930e-7c6f43af5a4e")
-	)
-	(wire
-		(pts
-			(xy 39.37 92.71) (xy 39.37 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12207db6-3d0c-4717-8864-c1af4dcb556b")
 	)
 	(wire
 		(pts
@@ -6013,7 +6005,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 95.25) (xy 48.26 95.25)
+			(xy 39.37 92.71) (xy 48.26 92.71)
 		)
 		(stroke
 			(width 0)
@@ -6713,6 +6705,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 92.71) (xy 39.37 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d0d2c07-6755-4a8d-9bfe-f1ed3abf3b24")
+	)
+	(wire
+		(pts
 			(xy 41.91 130.81) (xy 41.91 134.62)
 		)
 		(stroke
@@ -6940,6 +6942,16 @@
 			(type default)
 		)
 		(uuid "b7ef4450-376a-405b-bfc3-a817c7edc3b3")
+	)
+	(wire
+		(pts
+			(xy 48.26 92.71) (xy 48.26 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8116f11-09b5-432a-97c0-c0f08103866d")
 	)
 	(wire
 		(pts
@@ -7737,7 +7749,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03227e51-9e3d-4aaa-996b-121529c85f0c")
-		(property "Reference" "R10"
+		(property "Reference" "R9"
 			(at 205.74 209.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7801,7 +7813,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R10")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -7819,7 +7831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03634a7d-5794-43c6-bba8-1e3b433762d2")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7879,7 +7891,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -7977,7 +7989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0879417c-4cd0-4270-a593-39a0a6a602f3")
-		(property "Reference" "C9"
+		(property "Reference" "C8"
 			(at 129.54 195.7069 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8041,7 +8053,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C9")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -8151,7 +8163,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0dfd3a92-1526-4004-a87e-259e25be5b7b")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG01"
 			(at 48.26 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -8211,7 +8223,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#FLG03")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -8229,7 +8241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12d779eb-c728-4187-a39d-500c6e12ed45")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 191.77 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8291,7 +8303,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -8308,7 +8320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "168b0597-b358-4b78-adfb-0e009e672bce")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG03"
 			(at 202.565 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8369,7 +8381,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#FLG04")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -8386,7 +8398,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "19519c55-37e6-4851-8d22-c9fa26bd48ff")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 152.4 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8448,7 +8460,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8465,7 +8477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b02cea3-b9ea-4af4-ad62-771d9f4ca075")
-		(property "Reference" "R12"
+		(property "Reference" "R10"
 			(at 214.63 208.534 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8529,7 +8541,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R12")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -8546,7 +8558,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1cf25246-738f-4448-9c34-6a295f7a1cf2")
-		(property "Reference" "R14"
+		(property "Reference" "R3"
 			(at 120.396 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8608,7 +8620,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R14")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8625,7 +8637,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "220cba2a-4920-4d7d-bd77-05ce2b0c4c91")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 66.04 224.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8693,7 +8705,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8710,7 +8722,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22bdc2c4-db27-4953-9575-f5b6eebb91c2")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR012"
 			(at 199.39 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -8770,7 +8782,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR020")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -8787,7 +8799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25266403-0583-4c5b-b20f-244dccb45795")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 226.06 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8851,7 +8863,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -8869,7 +8881,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26e65030-02ff-4b0b-b25c-cd8ffdd85630")
-		(property "Reference" "U6"
+		(property "Reference" "U7"
 			(at 349.25 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8958,7 +8970,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "U6")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -8975,7 +8987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27cd955a-2fd2-4149-8dd9-578b248ad22d")
-		(property "Reference" "C13"
+		(property "Reference" "C12"
 			(at 217.424 184.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9039,7 +9051,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C13")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -9057,7 +9069,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28dbee74-2983-4d45-8172-63cb95a973c3")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 199.39 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9117,7 +9129,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -9134,7 +9146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31aa5c81-75cf-43ac-b3b8-b521570e7e57")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 74.676 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9213,7 +9225,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -9231,7 +9243,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "332e6f12-5f74-4cd5-a6e7-a22bc2011bae")
-		(property "Reference" "R8"
+		(property "Reference" "R11"
 			(at 222.25 229.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9293,7 +9305,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R8")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -9310,7 +9322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36b98c25-efc3-40c1-8ed9-bb63de6c28f8")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 152.4 83.566 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9372,7 +9384,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -9796,7 +9808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3bd8a58d-aaf8-48b8-a6ff-0e22b56a3b89")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR015"
 			(at 252.73 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -9856,7 +9868,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR018")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -9953,7 +9965,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4227b1a2-db98-4a1e-8481-c2a1ab823edb")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 69.85 136.0169 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10017,7 +10029,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -10035,7 +10047,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c40cb26-941f-4f5e-bcc7-d3b42ef1208e")
-		(property "Reference" "R7"
+		(property "Reference" "R14"
 			(at 246.38 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10099,7 +10111,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R7")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -10117,7 +10129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "505f7c08-34f8-4b97-b7aa-594d165bc2e6")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 364.49 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10179,7 +10191,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -10277,7 +10289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "513468ba-c5d5-4da6-91b7-a846d0537170")
-		(property "Reference" "C6"
+		(property "Reference" "C9"
 			(at 132.842 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10341,7 +10353,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C6")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -10643,7 +10655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "644b7b49-f7f4-4455-9ea3-f461a79b23f2")
-		(property "Reference" "C12"
+		(property "Reference" "C13"
 			(at 330.2 77.5969 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10707,7 +10719,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C12")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -10817,7 +10829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a9178ac-345a-4789-9064-0ab8ae955cac")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR03"
 			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10877,7 +10889,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR02")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -10895,7 +10907,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "784e0ebd-d82e-4642-adfb-a8b9e97c896f")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 254.8733 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11010,7 +11022,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -11110,7 +11122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81c83ecf-c94f-4dc4-8071-d348d6cfc88c")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09"
 			(at 172.72 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11170,7 +11182,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR08")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -11568,7 +11580,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d9ee6ed-da87-4dc3-872e-eb527914fc8b")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR02"
 			(at 44.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -11629,7 +11641,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR06")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -11647,7 +11659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fbb83ad-0a0a-4c15-84f1-0929264f45b0")
-		(property "Reference" "D4"
+		(property "Reference" "D3"
 			(at 247.9675 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11709,7 +11721,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "D4")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -11727,7 +11739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "948bf95c-f4f3-4549-b3bc-f9b2f81678fe")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR06"
 			(at 81.28 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -11787,7 +11799,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR010")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -11886,7 +11898,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bce0ce1-0963-4ab2-814f-e0c07f8d662f")
-		(property "Reference" "R15"
+		(property "Reference" "R7"
 			(at 191.77 236.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11950,7 +11962,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R15")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -11968,7 +11980,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e5f2d41-dc27-4c44-8eae-7222aa00a4b8")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG04"
 			(at 226.695 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12029,7 +12041,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#FLG01")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -12047,7 +12059,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e7ab696-0b58-4d2c-938e-c0b0198cf00a")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR014"
 			(at 223.52 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12107,7 +12119,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR012")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -12203,7 +12215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1697594-2473-4b49-82bb-f6742ac5cdd3")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 207.01 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12267,7 +12279,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -12285,7 +12297,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2a16b9b-4d02-4639-b7b7-756ac5101907")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR08"
 			(at 116.84 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -12345,7 +12357,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR09")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -12523,7 +12535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfa42e62-38e9-4f8a-9959-48614f0d2d35")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 207.01 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -12584,7 +12596,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -12720,7 +12732,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c47d4525-9593-4857-b37f-8b11fd381eef")
-		(property "Reference" "R9"
+		(property "Reference" "R12"
 			(at 222.25 241.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12782,7 +12794,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "R9")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -12800,7 +12812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca9cdef1-d8b3-40f0-bd55-ecc707bda699")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR018"
 			(at 369.57 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -12860,7 +12872,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -12978,7 +12990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce7f2e04-edc6-4556-ad29-30036767cf1d")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at 83.82 216.0269 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13042,7 +13054,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C8")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -13215,7 +13227,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e09bd036-398b-48c3-93f9-16a56dda625b")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR011"
 			(at 198.12 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -13275,7 +13287,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR014")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -13570,7 +13582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5cab6ad-09aa-43b9-b2f1-d60cde7c7ed6")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR04"
 			(at 68.58 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13630,7 +13642,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "#PWR03")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -13804,7 +13816,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd37899f-8825-43b8-a49a-f611338c8de3")
-		(property "Reference" "C3"
+		(property "Reference" "C4"
 			(at 71.12 56.0069 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13868,7 +13880,7 @@
 		(instances
 			(project "001-envsense"
 				(path "/0b0bc04d-9a58-4a7f-906b-a4797aca5e3f"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
